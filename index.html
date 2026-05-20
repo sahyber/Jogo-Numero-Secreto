@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://code.responsivevoice.org/responsivevoice.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Adivinhe o Número Secreto</title>
+</head>
+<body>
+    <main class="pagina">
+        <header class="pagina__titulo"></header>
+        <section class="conteudo">
+            <p class="conteudo__paragrafo"></p>
+            <input type="tel" class="conteudo__input" placeholder="Digite aqui">
+            <div class="chute conteudo__botao">
+                <button onclick="verificarChute()" class= "botao__ajuste" id="chutar">Chutar</button>
+                <button onclick="reiniciarJogo()" class="botao__ajuste" id="reiniciar" disabled>Novo Jogo</button>
+            </div> 
+        </section>
+        <footer class="rodape">
+            <div class="icons">
+                <a class="icon" href="https://www.linkedin.com/in/sahyber/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                <a class="icon" href="https://github.com/sahyber" target="_blank"><i class="fa-brands fa-square-github"></i></a>
+            </div>
+            <p id="conteudo__autor">@sahyber</p>
+        </footer>
+        <script src="https://kit.fontawesome.com/32658608d4.js" crossorigin="anonymous"></script>
+        <script src="app.js"></script>
+    </main>
+</body>
+</html>
